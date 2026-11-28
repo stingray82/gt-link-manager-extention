@@ -2,8 +2,6 @@
 
 A Chrome extension for creating and copying short links through the [GT Link Manager](https://gauravtiwari.org/product/gt-link-manager/) WordPress plugin. Quickly shorten the current page, customise individual links, and manage a small local history without opening the WordPress dashboard.
 
-> **Status:** Pre-release testing. The extension remains at version **1.0.0** while features are being refined.
-
 **Repository:** [stingray82/gt-link-manager-extention](https://github.com/stingray82/gt-link-manager-extention)
 
 ## Features
