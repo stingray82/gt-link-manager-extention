@@ -1,14 +1,14 @@
-# GT Link Quick Shortener — pre-release 1.0.0
+# GT Link Quick Shortener â€” 1.0.1
 
 Click the toolbar icon to customise destination, slug, link mode, redirect and metadata, or use the **Quick shorten & copy** button (uses saved defaults). Optional setting: **Instant shorten when popup opens**. Turn this *off* when you want to customise on click.
 
-Additional quick methods: a user-assigned keyboard shortcut and right-click a page or link → Shorten with GT Link. Background shortcuts display a Chrome notification and attempt to copy the new URL through an offscreen document. No shortcut is assigned by default to avoid conflicts with other extensions (such as Bitwarden). Open extension Settings → Configure shortcut in Chrome, then assign your preferred key combination under GT Link Quick Shortener. Alternatively visit `chrome://extensions/shortcuts` directly.
+Additional quick methods: a user-assigned keyboard shortcut and right-click a page or link â†’ Shorten with GT Link. Background shortcuts display a Chrome notification and attempt to copy the new URL through an offscreen document. No shortcut is assigned by default to avoid conflicts with other extensions (such as Bitwarden). Open extension Settings â†’ Configure shortcut in Chrome, then assign your preferred key combination under GT Link Quick Shortener. Alternatively visit `chrome://extensions/shortcuts` directly.
 
 ## Features
-- Secure random slugs by default, 6 characters, configurable 4–20
+- Secure random slugs by default, 6 characters, configurable 4â€“20
 - Default link mode (standard with prefix, direct without prefix, or regex pattern match), saved automatically and overridable per link in the creation form
 - Customisable slug, redirect and metadata in popup
-- Duplicate destination check: scans active link pages and compares their destination fields, without treating a trailing path slash as a difference. Popup actions offer reuse or allow a one-off new link; background actions automatically reuse the existing link. The settings checkbox can disable duplicate prevention.
+- Duplicate destination check: scans active link pages and compares their destination fields, without treating a trailing path slash as a difference. The Quick shorten & copy button, keyboard shortcut and context menu automatically reuse and copy an existing link. The custom create form offers reuse or a one-off new link. The settings checkbox can disable duplicate prevention.
 - 20 recent links saved locally, shown on a separate History page with copy/open/reuse and click-stat refresh
 - Click counters refresh on demand (GET links/{id}); requires server support and permissions
 - WordPress Application Password is not shown after saving, with Forget Credentials control
